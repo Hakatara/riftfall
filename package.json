@@ -1,0 +1,20 @@
+{
+  "name": "riftfall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Riftfall: a 3D falling-block puzzle adventure with nine realms and a boss battle.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/",
+    "e2e": "node scripts/e2e.mjs",
+    "shots": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "playwright-core": "^1.48.0"
+  }
+}
